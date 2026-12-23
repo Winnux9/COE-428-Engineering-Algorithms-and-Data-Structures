@@ -1,0 +1,4 @@
+This lab required to implement your own 'mySort' algorithm in the first part and to use argc and argv in a second main function in the second part. Both parts worked.
+
+Question 1:
+Given the supplied object module, in order to write a mySort() function with the same signature used in the the lab, the unsigned int would be the range to be sorted. For example in an array size of 10, if you put in 5 for the unsigned int, it would sort every possible range to be sorted. So it would sort from array element 0-4 then print, 1-5 then print, until it reaches 4-9. So not only can you see the specific range that you want, but you can see other ranges as well. The unsigned int value would just be the gap number between first and last in the supplied object module.
