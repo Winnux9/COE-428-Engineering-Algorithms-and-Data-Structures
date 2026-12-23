@@ -1,0 +1,17 @@
+This lab required to modify the already existing main() function to fix the indicated bugs. Everything worked.
+
+Question 1:
+1. The first recursive call to towers() will be:
+..towers(4, 2, 1)
+
+2. There will be fifteen recursive calls that will be made before the first recursive call returns to the initial invocation.
+
+3. After invoking the first recursive call to towers() and the invocation has returned, the first move will be printed to stdout. Given the first recursive call, it will print in the first line of stdout: 2 3. This is the first move, and the following will be the next moves given by the next recursive calls.
+
+4. The second recursive call to towers() will be:
+..towers(4, 1, 3)
+
+Question 2:
+If towers(8, 1, 2) was invoked, there would be 255 lines printed to stdout. That is because that is how many moves it takes to move 8 disks from tower 1 to 2.
+
+
