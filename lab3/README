@@ -1,0 +1,8 @@
+This lab required to implement two sorting algorithms, InsertionSort and Merge Sort. Both parts worked.
+
+InsertionSort Analysis:
+In regard to the implementation of insertionSort, there is a pattern for each of the compares/swaps/copies for worst-, best-, and average-case scenarios. A worst-case would be an array sorted in reverse, a best-case would be an array sorted already, and a average-case scenario would be an array sorted in random order. For a worst-case scenario, the equation in order would be [n(n-1)/2] , [(n(n-1)/2] , n. For a best-case scenario, the equation in order would be n-1 , 0 , n. For a average-case scenario, the equation for copies would be n. However, compares and copies can vary drastically but can be assumed to be more than best-case and less than worst-case for n.
+
+MergeSort Analysis:
+In regard to the implementation of mergeSort, there is a pattern for each of the compares/swaps/copies for worst-, best-, and average-case scenarios. Due to how this sorting algorithm works, all cases are nearly the same. For all case scenarios, the equation for swaps and copies is nlog(n) with a logarithm base of 2. However since all cases are nearly the same, it is too unpreditable to determine an equation for compares.
+
