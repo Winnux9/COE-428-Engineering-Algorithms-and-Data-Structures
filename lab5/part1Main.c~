@@ -1,0 +1,49 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <ctype.h>
+extern char *  pop();
+extern void push(char *);
+
+int main(int argc, char * argv[])
+{
+  int ch, end;
+  while ((ch = getchar()) != EOF) {
+    if (!(isalpha(ch) || ch == '>' || ch == '<' || ch == '/'))
+      continue;
+    else if (ch == '<'){
+      ch == getchar();
+      
+    if (isalpha(ch) == 0){
+            end == getchar();
+	    if ((end != '>') && (end != EOF)){
+	    push(ch);
+	    
+	    } else {
+	    fprintf(stdout, "Tag is incomplete, try again.\n");
+	    exit(1);
+	    }
+    } else if(ch == '/') {
+	ch == getchar();
+	if(isalpha(ch)){
+	end == getchar();
+	    if ((end == '>') && (end != EOF)){
+	        if (pop() == ch){
+	        continue;
+	        } else {
+		fprintf(stdout, "Top of stack doesn't match.\n");
+	        exit(1);
+            }
+	    }
+	}
+    }
+
+    } else {
+    fprintf(stdout, "Incorrect Input, try again.\n");
+    exit(1);
+    }
+
+
+
+  }
+  exit(0);
+}

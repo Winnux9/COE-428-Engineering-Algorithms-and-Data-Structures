@@ -1,0 +1,4 @@
+This lab required to implement XML using a Stack data structure in the first part and represent a Heap tree structure as XML in the second part. Both parts worked.
+
+Question:
+How I would modify Requirement 1 to allow the 'stand-alone' tag is to add some steps. Between steps 3 and 4, I would put an additional step to check if there is a slash (/) character after the start tag. If not, move to next step. If there was a slash, ignore the tag completely. Since it has a start-tag and end-tag, there is no point in pushing it in a stack and popping it.

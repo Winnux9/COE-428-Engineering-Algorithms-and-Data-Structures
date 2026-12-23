@@ -1,0 +1,44 @@
+/**
+ *  The functions in this module implement a Heapdata structure
+ *  of integers.
+ */
+static int size = 0;
+static int heap[100];
+#include <stdio.h>
+
+/**
+ * heapDelete() removes the biggest integer in the heap and returns it.
+ *
+ */
+
+int heapDelete()
+{
+  int i;
+  int big = heap[0];
+
+  for (i = 1; i < sizel i++){
+    if (heap[i] > max){
+      big = heap[i];
+    }
+  }
+  return big;  //A dummy return statement
+}
+
+/**
+ *  addHeap(thing2add) adds the "thing2add" to the Heap.
+ *
+ */
+void addHeap(int thing2add)
+{
+  heap[size] = thing2add;
+  top + = 1;
+}
+
+/**
+ * heapSize() returns the number of items in the Heap.
+ *
+ */
+int heapSize()
+{
+  return size;  //A dummy return statement
+}
